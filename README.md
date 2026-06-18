@@ -167,36 +167,6 @@ Through this project, I revised:
 - NLP Text Preprocessing
 - Dimensionality Reduction for Embeddings
 
----
-
-## Future Improvements
-
-- Train FastText embeddings for comparison.
-- Experiment with larger embedding dimensions.
-- Compare Word2Vec with Transformer-based embeddings.
-- Build a character relationship graph using embeddings.
-
----
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/GameOfThrones-NLP.git
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the project:
-
-```bash
-python main.py
-```
 
 ---
 
